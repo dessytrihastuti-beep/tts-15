@@ -1,0 +1,166 @@
+/* GLOBAL */
+body{
+  margin:0;
+  font-family:'Poppins', sans-serif;
+  background:#e8f0ff;
+  color:#10304a;
+  opacity:0;
+  transform:translateX(40px);
+  transition:all .6s ease;
+}
+
+body.loaded{
+  opacity:1;
+  transform:translateX(0);
+}
+
+/* NAV */
+.nav{
+  display:flex;
+  gap:22px;
+  padding:18px 30px;
+  background:white;
+  box-shadow:0 3px 12px rgba(0,0,0,0.08);
+  position:sticky;
+  top:0;
+  font-weight:600;
+}
+
+.nav a{
+  text-decoration:none;
+  color:#345;
+}
+
+.nav a.active{
+  color:#4e8cff;
+}
+
+/* HERO */
+.hero{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:50px;
+  padding:70px 20px;
+}
+
+.hello{
+  font-family:'Rubik', sans-serif;
+  font-size:120px;
+  font-weight:900;
+  color:transparent;
+  -webkit-text-stroke:4px #7cb7ff;
+}
+
+/* COMPUTER AESTHETIC */
+.computer{
+  width:220px;
+  padding:22px;
+  border-radius:16px;
+  text-align:center;
+  background:linear-gradient(#ffe4f4, white);
+  box-shadow:0 10px 18px rgba(0,0,0,0.08);
+}
+
+.screen{
+  width:160px;
+  height:100px;
+  margin:auto;
+  background:#ffd6f3;
+  border-radius:10px;
+  border:3px solid #ffbce9;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-weight:700;
+}
+
+/* BUTTON */
+.btn{
+  margin-top:20px;
+  padding:12px 26px;
+  font-size:17px;
+  border:none;
+  border-radius:14px;
+  background:#4e8cff;
+  color:white;
+  cursor:pointer;
+}
+
+.btn-small{
+  margin-top:10px;
+  padding:8px 14px;
+  border:none;
+  border-radius:10px;
+  background:#ff8fb4;
+  color:white;
+  cursor:pointer;
+}
+
+/* ABOUT ME (DIBESARKAN) */
+.about-big{
+  display:flex;
+  padding:50px;
+  gap:60px;
+  transform:scale(1.1);
+}
+
+.profile-card{
+  width:320px;
+  background:white;
+  padding:25px;
+  border-radius:16px;
+  text-align:center;
+  box-shadow:0 8px 20px rgba(0,0,0,0.07);
+}
+
+.avatar{
+  width:200px;
+  height:200px;
+  object-fit:cover;
+  border-radius:16px;
+  margin-bottom:12px;
+}
+
+/* POLAROID AESTHETIC */
+.polaroid-grid{
+  display:flex;
+  gap:14px;
+  flex-wrap:wrap;
+}
+
+.poly{
+  width:160px;
+  height:160px;
+  object-fit:cover;
+  border-radius:12px;
+  box-shadow:0 8px 18px rgba(0,0,0,0.12);
+}
+
+.rot-1{transform:rotate(-3deg);}
+.rot-2{transform:rotate(4deg);}
+.rot-3{transform:rotate(-6deg);}
+
+/* Center section "Hi, aku [Nama Kamu]" */
+.intro-text {
+    text-align: center;
+    width: 100%;
+    margin-top: 40px;
+}
+
+.intro-text h2 {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.intro-text p {
+    font-size: 1rem;
+    margin-top: 5px;
+}
+
+.section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
